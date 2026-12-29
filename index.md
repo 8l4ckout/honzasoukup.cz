@@ -2,7 +2,7 @@
 title: Honza Soukup — UX v době AI
 url: https://www.honzasoukup.cz/
 language: cs
-updated: 2026-10-04
+updated: 2026-12-29
 contact: jsem@honzasoukup.cz
 english: https://www.honzasoukup.cz/en/index.md
 ---
@@ -15,7 +15,7 @@ Zabývám se UX v době umělé inteligence: kde AI lidem opravdu pomůže, kde 
 
 Jestli člověk s produktem píše v chatu, mluví na brýle, nebo na AI přívěsek na krku, otázka zůstává stejná: pomohlo mu to a věří tomu? Proto mapuju procesy a data, rozhoduju, co automatizovat a co vůbec nedělat, a stavím funkční prototypy.
 
-Dnes to nejvíc uplatňuju na vlastních projektech v nemovitostech. Postavil jsem si například systém, který prochází katastr, letecké snímky, územní plány a fotky ulic a s pomocí AI vybírá zanedbané pozemky s potenciálem. Práci, na kterou bych dřív potřeboval tým, dělají agenti.
+Dnes to nejvíc uplatňuji na vlastních projektech.
 
 Pět let jsem byl Senior UX designérem ve farmaceutické firmě MSD (Merck). UX se věnuji od roku 2016. Pomáhal jsem firmám jako SlidesLive, Aukro, StartupJobs, Mamio, Maplo a dalším.
 

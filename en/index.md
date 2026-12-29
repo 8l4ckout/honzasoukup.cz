@@ -2,7 +2,7 @@
 title: Honza Soukup — UX in the age of AI
 url: https://www.honzasoukup.cz/en/
 language: en
-updated: 2026-10-04
+updated: 2026-12-29
 contact: jsem@honzasoukup.cz
 ---
 
@@ -14,7 +14,7 @@ I work on UX in the age of artificial intelligence: where AI genuinely helps peo
 
 Whether someone types into a chat, talks to their glasses or to an AI pendant around their neck, the question stays the same: did it help, and do they trust it? So I map processes and data, decide what to automate and what not to build at all, and build working prototypes.
 
-Today I apply this mostly to my own real-estate projects. For example, I built a system that goes through the land registry, aerial imagery, zoning plans and street-level photos and uses AI to find neglected plots with potential. Work I used to need a team for is now done by agents.
+Today I apply this mostly to my own projects.
 
 For five years I was a Senior UX Designer at the pharmaceutical company MSD (Merck). I have worked in UX since 2016, with companies such as SlidesLive, Aukro, StartupJobs, Mamio, Maplo and others.
 
